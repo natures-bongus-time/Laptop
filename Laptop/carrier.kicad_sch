@@ -1,0 +1,2270 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7f1ffe8c-303a-4903-8b1c-4f3e61abbb40")
+	(paper "A4")
+	(lib_symbols)
+	(no_connect
+		(at 67.31 49.53)
+		(uuid "912e90cf-65d0-4819-8fa5-026816c710a6")
+	)
+	(no_connect
+		(at 67.31 53.34)
+		(uuid "a31593b2-9e26-48a3-a6b8-38d6517d6688")
+	)
+	(no_connect
+		(at 67.31 45.72)
+		(uuid "b7f7660c-70b4-4e35-bdc2-e0da7cb752f7")
+	)
+	(sheet
+		(at 67.31 81.28)
+		(size 27.94 64.77)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0622d9ed-6920-4951-8002-c23db24fd82c")
+		(property "Sheetname" "PCIe x4"
+			(at 67.31 80.5684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PCIe x4.kicad_sch"
+			(at 67.31 146.6346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PCIE_RX_3-" output
+			(at 95.25 97.79 0)
+			(uuid "c56bd56a-ce66-47cc-8c8b-814722fa07da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX_2-" output
+			(at 95.25 102.87 0)
+			(uuid "35900b59-de44-4d2b-87f6-a2e6b42dfa75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX_3+" output
+			(at 95.25 95.25 0)
+			(uuid "97adac8f-8bfd-4f8a-95be-7bd69f46140c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX_0-" output
+			(at 95.25 113.03 0)
+			(uuid "61d8cbc4-1f53-4560-a2a8-1ab9fb3f44ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX_1-" output
+			(at 95.25 107.95 0)
+			(uuid "5c204890-a69c-4317-b10a-11b5aa28ddeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX_1+" output
+			(at 95.25 105.41 0)
+			(uuid "7a1f6811-be38-4833-9f0b-0b5102a9c49c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX_0+" output
+			(at 95.25 110.49 0)
+			(uuid "fb664599-ad81-4ddf-a317-5a26278c6462")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_RX_2+" output
+			(at 95.25 100.33 0)
+			(uuid "5e4f7c61-5a08-4e91-b79f-b6586d97825c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PLT_RST}" input
+			(at 95.25 83.82 0)
+			(uuid "be6d84d9-ae6a-49e3-8683-b10574c7eaaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "REFCLK-" input
+			(at 95.25 140.97 0)
+			(uuid "456b031d-4bc7-40bd-b4b5-90b128eaa5c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "REFCLK+" input
+			(at 95.25 138.43 0)
+			(uuid "d15878ee-67ea-4f56-b378-48ca22429a71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_3-" input
+			(at 95.25 119.38 0)
+			(uuid "8c28e0bf-7b53-4d7a-ab18-b0a442540620")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_3+" input
+			(at 95.25 116.84 0)
+			(uuid "9d811ff0-248d-4a2d-91ae-fb26acbf9335")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_2-" input
+			(at 95.25 124.46 0)
+			(uuid "95918fb7-b63f-4f0b-a644-305b899f32c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_0+" input
+			(at 95.25 132.08 0)
+			(uuid "b5ab5f47-a0bc-417d-8129-5be9e5df52b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_2+" input
+			(at 95.25 121.92 0)
+			(uuid "1ddd03f7-85f6-4232-864e-3eaa4614e308")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_1-" input
+			(at 95.25 129.54 0)
+			(uuid "968651c9-8eca-4476-a408-27724cf836d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_0-" input
+			(at 95.25 134.62 0)
+			(uuid "fd0bd109-ea40-4ed4-ab03-88c4cb5deda3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PCIE_TX_1+" input
+			(at 95.25 127 0)
+			(uuid "f5e4758a-3189-4d59-a402-d138ffd89e88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{WAKE}" input
+			(at 95.25 86.36 0)
+			(uuid "3f844d52-1a02-4f55-990d-ce6deea1d321")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 67.31 152.4)
+		(size 27.94 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0f8a9ce5-2459-46bf-a4a6-fe168fa1c5db")
+		(property "Sheetname" "USB2.0&USB3.0"
+			(at 67.31 151.6884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "USB2.0&USB3.0.kicad_sch"
+			(at 67.31 196.1646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB3_SSRX_P" input
+			(at 95.25 182.88 0)
+			(uuid "bc3569fb-35cd-441f-b750-8ccb0fdc565b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3_SSRX_N" input
+			(at 95.25 180.34 0)
+			(uuid "7b807fa8-0f89-47c9-96c5-c3f49b4bb176")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3_SSTX_N" output
+			(at 95.25 175.26 0)
+			(uuid "b7b7a37f-f5b3-4727-9304-ac5dd1e15d79")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P5+" bidirectional
+			(at 95.25 191.77 0)
+			(uuid "246d02c2-63c1-4f74-bee9-24575824505d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P5-" bidirectional
+			(at 95.25 194.31 0)
+			(uuid "25b58d31-06ca-493c-9ce5-9c8f2bee5dd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB3_SSTX_P" output
+			(at 95.25 177.8 0)
+			(uuid "bb24f8dd-4d75-4898-a036-d32318db006d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P1+" bidirectional
+			(at 95.25 166.37 0)
+			(uuid "bb902455-ac70-489a-ba09-d29df3f42e1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P3-" bidirectional
+			(at 95.25 170.18 0)
+			(uuid "fcacc60f-f488-4fa7-b541-a185c1856159")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P3+" bidirectional
+			(at 95.25 172.72 0)
+			(uuid "69fe9935-90bf-429d-a87f-dc67f3e570a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P1-" bidirectional
+			(at 95.25 163.83 0)
+			(uuid "1b8bd505-7ce6-475d-8437-62804abf12fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P2+" bidirectional
+			(at 95.25 186.69 0)
+			(uuid "44f98ec1-5fb2-4365-8a1c-752b1a8e72c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB4_SSRX_N" input
+			(at 95.25 161.29 0)
+			(uuid "d5e0de31-4132-4de9-9dd5-71fddd33c5fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB4_SSRX_P" input
+			(at 95.25 158.75 0)
+			(uuid "f6307e1b-1985-49a5-b8d6-9d1457205fb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB4_SSTX_N" output
+			(at 95.25 156.21 0)
+			(uuid "bb3d6fae-21ba-4a10-844b-2e347ee36b64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB4_SSTX_P" output
+			(at 95.25 153.67 0)
+			(uuid "1788e484-ce6a-47b8-b668-9ea0efc6ce2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P2-" bidirectional
+			(at 95.25 189.23 0)
+			(uuid "99637165-3642-4f23-91f8-420703ba75e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 67.31 41.91)
+		(size 27.94 16.51)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "13229d8d-6fa2-4932-afb2-9b6be60ed352")
+		(property "Sheetname" "Fan_Temp"
+			(at 67.31 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fan_temp.kicad_sch"
+			(at 67.31 59.0046 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN_1_TAC" output
+			(at 95.25 45.72 0)
+			(uuid "583d43f9-233f-4910-9c85-73bf0b9833aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN_1_PWM" input
+			(at 95.25 49.53 0)
+			(uuid "a8e5f7e3-67e7-41b3-8087-2d99f2f982e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN_2_PWM" input
+			(at 67.31 49.53 180)
+			(uuid "ca9fb75c-b3ed-4aeb-a32f-0902452bc636")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_2_TAC" output
+			(at 67.31 45.72 180)
+			(uuid "3eef3263-fc74-4999-8a46-f6b1c9fb05b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP" output
+			(at 67.31 53.34 180)
+			(uuid "973dacc6-f3e8-4722-beda-db2700bf5892")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 12.7)
+		(size 114.3 186.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "13c54872-ea97-42cb-a35e-6788144669b6")
+		(property "Sheetname" "LattePanda Module"
+			(at 104.14 11.9884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LattePanda Module.kicad_sch"
+			(at 104.14 199.9746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HSIO_11_TX+" output
+			(at 104.14 120.65 180)
+			(uuid "93b846e6-e1b4-421d-a59e-3ce0bcd4ac21")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_11_TX-" output
+			(at 104.14 123.19 180)
+			(uuid "d9fe7fa6-aa7a-46bb-88fc-5ed0b86e4125")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_11_RX+" input
+			(at 104.14 99.06 180)
+			(uuid "08387888-82e0-491c-87c9-a79c78515a25")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_11_RX-" input
+			(at 104.14 101.6 180)
+			(uuid "b93284d0-9381-4c10-b3d8-9fb576769223")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_6_TX-" output
+			(at 218.44 24.13 0)
+			(uuid "7278197c-46ab-4d8d-a610-776ae5a51d1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_6_RX+" input
+			(at 218.44 26.67 0)
+			(uuid "daaf4bc3-2826-4e17-a5d8-ab801bb27d31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_6_RX-" input
+			(at 218.44 29.21 0)
+			(uuid "e6e4c377-6c75-4975-aaff-bc4ead921417")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_6_TX+" output
+			(at 218.44 21.59 0)
+			(uuid "6979229a-643b-4f20-8e8b-a59d651414cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P1-" bidirectional
+			(at 104.14 167.64 180)
+			(uuid "ec3859e5-1ef2-42f9-a0f8-6b8b8f9308a9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P1+" bidirectional
+			(at 104.14 170.18 180)
+			(uuid "ad4e4d53-aec1-487e-bfc2-eff6be2ae6f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P2+" bidirectional
+			(at 104.14 190.5 180)
+			(uuid "2989d606-ce96-4b7e-9de7-6a668f7960de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P3+" bidirectional
+			(at 104.14 176.53 180)
+			(uuid "3691841c-fc43-4a24-8e54-eccc3d96d787")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P3-" bidirectional
+			(at 104.14 173.99 180)
+			(uuid "e5e102bd-9c76-4d7a-8939-c396d100ff04")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P2-" bidirectional
+			(at 104.14 193.04 180)
+			(uuid "01b49160-ed47-4d08-93a9-d04f97119da0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_8_TX+" output
+			(at 104.14 135.89 180)
+			(uuid "141925c2-3173-4805-b872-8656ed2450b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_8_TX-" output
+			(at 104.14 138.43 180)
+			(uuid "4e408be9-2840-4838-9ec1-761ee742ef9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_1_TX-" output
+			(at 104.14 160.02 180)
+			(uuid "187c7d0f-ce13-4bef-b270-a910f0adf542")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_1_RX+" input
+			(at 104.14 162.56 180)
+			(uuid "c0d3d242-a362-473c-9fac-bf58196b04e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_1_RX-" input
+			(at 104.14 165.1 180)
+			(uuid "b404776f-5778-4f57-adcb-87d4ea60212a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_0_TX-" output
+			(at 104.14 179.07 180)
+			(uuid "55cc7a48-262a-4582-acf3-0f61e55c7274")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_0_TX+" output
+			(at 104.14 181.61 180)
+			(uuid "018e2287-141c-435c-bcd5-7b36fe134446")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_9_TX-" output
+			(at 104.14 133.35 180)
+			(uuid "30a34a40-44e1-452d-a4c6-67334a846a32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_9_TX+" output
+			(at 104.14 130.81 180)
+			(uuid "cde23323-3e66-4b5f-9f36-07338283a4cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_8_RX+" input
+			(at 104.14 114.3 180)
+			(uuid "ed7ab7bf-eacd-47f1-bff9-6d4f6c7b99a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_8_RX-" input
+			(at 104.14 116.84 180)
+			(uuid "deadb223-a6e5-47f0-ae4b-06cb1b4a8f83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_9_RX+" input
+			(at 104.14 109.22 180)
+			(uuid "d3d4dd69-2098-4505-bd68-8cda402ea0f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_10_RX-" input
+			(at 104.14 106.68 180)
+			(uuid "0d6f9bcf-aa4d-4d96-917a-c8e1f271933b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_9_RX-" input
+			(at 104.14 111.76 180)
+			(uuid "4cec63b8-9a35-4552-9634-02d34fc1db54")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_10_RX+" input
+			(at 104.14 104.14 180)
+			(uuid "ce35f999-c35e-445d-b150-46f6eb16a783")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_10_TX+" output
+			(at 104.14 125.73 180)
+			(uuid "3dd97b54-6516-412f-848a-e95c5c7d7b31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_10_TX-" output
+			(at 104.14 128.27 180)
+			(uuid "c443a9f6-e853-42ce-8d0a-2e96fb0d5553")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_0_RX-" input
+			(at 104.14 184.15 180)
+			(uuid "347d285e-4ce3-48b1-93ee-097a315d8055")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_1_TX+" output
+			(at 104.14 157.48 180)
+			(uuid "f4baa59e-70fe-4d2e-b336-03124e3eafca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_0_RX+" input
+			(at 104.14 186.69 180)
+			(uuid "afc2e0ad-ef69-4883-8f01-1fa3095befa4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLK2-" output
+			(at 104.14 144.78 180)
+			(uuid "935d2ff6-fbcf-4458-94b4-ac4bdda3b37f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLK2+" output
+			(at 104.14 142.24 180)
+			(uuid "6ad62762-45fe-400c-993b-4f0f2dbdf46e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLK4-" output
+			(at 218.44 34.29 0)
+			(uuid "6c62ac09-e5cb-4973-bd0e-d3c008b42dd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "REFCLK4+" output
+			(at 218.44 31.75 0)
+			(uuid "f6fe3fed-d51f-432a-ad39-43aabbf11224")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PLT_RST}" output
+			(at 104.14 87.63 180)
+			(uuid "f6cbc3ea-f6d1-4167-b7bd-a09aa3a3c702")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{PEWAKE}" output
+			(at 104.14 90.17 180)
+			(uuid "ada91fa7-9674-40e6-aee8-4c5ae9b4530a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P7+" bidirectional
+			(at 218.44 151.13 0)
+			(uuid "06b47d42-237f-4928-9706-43e169a4d587")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX1+" output
+			(at 218.44 73.66 0)
+			(uuid "e628a2a6-67fe-4bb9-ab84-a6adf382792d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX2+" output
+			(at 218.44 68.58 0)
+			(uuid "30ccab65-5f6c-4ff6-9d75-dc4fdd892515")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX2-" output
+			(at 218.44 71.12 0)
+			(uuid "d06d2625-77fc-462f-8dec-3deb947b956b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX0-" output
+			(at 218.44 81.28 0)
+			(uuid "c2ba7781-f885-4ae5-b16b-75812b50d536")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX0+" output
+			(at 218.44 78.74 0)
+			(uuid "d84768ff-39f4-44e6-ae12-d74ff9601f19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX1-" output
+			(at 218.44 76.2 0)
+			(uuid "9acb00c9-6e53-4b50-a25b-f2ad8ce62f3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX3-" output
+			(at 218.44 66.04 0)
+			(uuid "d974bb90-939a-4af0-9e55-dca0a7ac07c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_DDC_SDA" bidirectional
+			(at 218.44 59.69 0)
+			(uuid "47d33cf9-13dc-4b12-a0b8-9e0085b6b5b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_TX3+" output
+			(at 218.44 63.5 0)
+			(uuid "5d61b742-46ab-420c-9fcc-d12e8bf32dcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_HPD" input
+			(at 218.44 53.34 0)
+			(uuid "7464c27f-8e9f-44d9-8e9c-4b0ca56af93b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DDI_B_DDC_SCL" output
+			(at 218.44 57.15 0)
+			(uuid "d1a6087f-6c29-491e-a695-933d32131340")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P5-" bidirectional
+			(at 104.14 198.12 180)
+			(uuid "bd694168-816c-4713-bec0-e74f00e66b8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P5+" bidirectional
+			(at 104.14 195.58 180)
+			(uuid "c156c11f-5306-41ed-a51f-8a96b315a5c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{PWR_LED}{slash}~{PSON}" output
+			(at 104.14 30.48 180)
+			(uuid "ca85f8e1-48ad-47b8-b39a-923d32a60546")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{PWR_SW}" input
+			(at 104.14 25.4 180)
+			(uuid "76599635-7d29-4c40-8488-cfd54697ee63")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RST_SW}" input
+			(at 104.14 22.86 180)
+			(uuid "3eddb826-679c-4df7-9215-ebbb2e96d30c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLK0+" output
+			(at 218.44 181.61 0)
+			(uuid "7bfb4c08-ea2e-4fac-bc85-315d86fa69a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "REFCLK0-" output
+			(at 218.44 179.07 0)
+			(uuid "c992b8ff-9691-44da-a6ff-f81a8669947a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SLS_S3" output
+			(at 104.14 27.94 180)
+			(uuid "c1eb1465-f066-43d9-8100-f9de353fd00f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HSIO_3_TX+" output
+			(at 218.44 167.64 0)
+			(uuid "a8298922-ab64-4229-ab9c-a2beaea99c36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_2_TX+" output
+			(at 218.44 184.15 0)
+			(uuid "09a32a61-07f6-4de2-b90f-454898ec5755")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_2_RX+" input
+			(at 218.44 189.23 0)
+			(uuid "e7441b3d-b177-4384-b542-90d1f342b2da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_2_RX-" input
+			(at 218.44 191.77 0)
+			(uuid "0a2c41ee-ee03-4288-b8f8-ae987a086d0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_2_TX-" output
+			(at 218.44 186.69 0)
+			(uuid "fec0b999-6c7f-4519-86ff-4a5f362c69a4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_3_TX-" output
+			(at 218.44 170.18 0)
+			(uuid "52769899-56fe-41ae-9ecd-80120cae4232")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_3_RX+" input
+			(at 218.44 162.56 0)
+			(uuid "562a8d39-a284-4918-9d39-648c0369a91d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HSIO_3_RX-" input
+			(at 218.44 165.1 0)
+			(uuid "f022a083-5726-4244-940e-0f6796565274")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SUSCLK_WIFI" input
+			(at 218.44 147.32 0)
+			(uuid "da94cb77-9122-4abc-8585-b681c07410b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SOC_UART0_RX" input
+			(at 218.44 116.84 0)
+			(uuid "44262eca-ae38-4b60-a6bc-fb5bf93ff06e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SOC_UART1_RX" input
+			(at 218.44 121.92 0)
+			(uuid "4681c31f-d090-4ef3-b6b1-01ffd56b57c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SOC_UART1_TX" output
+			(at 218.44 119.38 0)
+			(uuid "a009e2df-a84a-494f-bb85-b92085d4ff86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SOC_UART0_TX" output
+			(at 218.44 114.3 0)
+			(uuid "33fa533c-1176-4383-9991-de0f6aa0d0f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SOC_UART2_RX" input
+			(at 218.44 127 0)
+			(uuid "aad4dca7-f20e-4c5d-a184-33b49061ec6d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SOC_UART2_TX" output
+			(at 218.44 124.46 0)
+			(uuid "760f4c0d-0e2a-4ae1-bd60-89b188bf1bbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C2_SCL" output
+			(at 218.44 95.25 0)
+			(uuid "040a7806-75ce-4a67-bb32-d691e98027e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C3_SDA" bidirectional
+			(at 218.44 97.79 0)
+			(uuid "0e32a9e5-4cbf-4a02-afdd-197e00d898d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C4_SCL" output
+			(at 218.44 105.41 0)
+			(uuid "48da13c8-d04d-4abb-8c20-4cee1566ad03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C2_SDA" bidirectional
+			(at 218.44 92.71 0)
+			(uuid "e73ce395-823b-497f-abdb-9711ed08f06c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C4_SDA" bidirectional
+			(at 218.44 102.87 0)
+			(uuid "51602bfb-5d44-48e3-84be-15e126171169")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C3_SCL" output
+			(at 218.44 100.33 0)
+			(uuid "c618210a-19db-44a2-8c53-ea38f198e992")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C5_SDA" bidirectional
+			(at 218.44 107.95 0)
+			(uuid "581203bf-fa9b-4079-8d1b-6fff291061a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C5_SCL" output
+			(at 218.44 110.49 0)
+			(uuid "0b7b3ac2-744f-4faa-bc32-300c9cd7df1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "REFCLK3+" output
+			(at 218.44 157.48 0)
+			(uuid "dfd8509a-eaec-4e4f-b742-1be40de1726c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "REFCLK3-" output
+			(at 218.44 160.02 0)
+			(uuid "c88f364b-c1ea-41ec-8318-472a4ff0fa3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_2_P7-" bidirectional
+			(at 218.44 153.67 0)
+			(uuid "0ffc8501-6997-4aea-9d04-978d475f231d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN_1_PWM" output
+			(at 104.14 53.34 180)
+			(uuid "ac3719b8-5ba9-4cf7-b4f1-55c504a75039")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN_1_TAC" input
+			(at 104.14 49.53 180)
+			(uuid "a0d1374c-d29d-45f1-8070-ff77dab7b653")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 250.19 133.35)
+		(size 29.21 63.5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1d2639f9-d4a9-4653-b230-231ee8e4a651")
+		(property "Sheetname" "M.2 E&M Key"
+			(at 250.19 132.6384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "M.2 E&M Key.kicad_sch"
+			(at 250.19 197.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SUSCLK" output
+			(at 250.19 144.78 180)
+			(uuid "57fac9b7-98cc-4df7-a686-e448e00f05d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLKM+" input
+			(at 250.19 176.53 180)
+			(uuid "b4380b48-d734-4513-99cf-262001c40994")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLKM-" input
+			(at 250.19 179.07 180)
+			(uuid "11038f33-602e-415a-8c0b-f3cca946f1f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{PLT_RST}" input
+			(at 250.19 137.16 180)
+			(uuid "d5b68e3f-35e0-4069-bb76-38876b742965")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{WAKE}" input
+			(at 250.19 139.7 180)
+			(uuid "6a60eb99-3a37-4e3c-abde-ccd495eff73b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX_1+" input
+			(at 250.19 181.61 180)
+			(uuid "2953eda8-bcf1-4985-a8f1-7c5bb46942df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX_1+" output
+			(at 250.19 186.69 180)
+			(uuid "0e50d1e1-f079-4e98-b1c6-91e0284f4b52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX_1-" output
+			(at 250.19 189.23 180)
+			(uuid "4111a5a4-c314-4c80-b5be-954f0045a1a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX_1-" input
+			(at 250.19 184.15 180)
+			(uuid "896a4cc4-1b09-45a3-8bdf-9ea9303937a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLKE-" input
+			(at 250.19 157.48 180)
+			(uuid "97de4924-c102-404a-8c2d-144b8a846e76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "REFCLKE+" input
+			(at 250.19 154.94 180)
+			(uuid "75030114-1854-42d4-8921-a7c701b37b41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P7-" bidirectional
+			(at 250.19 151.13 180)
+			(uuid "bdebb4c5-6b23-4307-9dc5-1ce1e44f7c3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX_0-" input
+			(at 250.19 167.64 180)
+			(uuid "d0bf14e6-7b43-4a4c-b8d3-3f63569a4f26")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_2_P7+" bidirectional
+			(at 250.19 148.59 180)
+			(uuid "2c6130b3-269d-4507-a2e4-6ccbb7e13ffd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX_0+" output
+			(at 250.19 160.02 180)
+			(uuid "eee274f7-df1e-4f5d-af5a-74d4d5941268")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_RX_0-" output
+			(at 250.19 162.56 180)
+			(uuid "dc8fcedf-6f42-4306-ba56-4cc1f72d758d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PCIE_TX_0+" input
+			(at 250.19 165.1 180)
+			(uuid "99d3fb77-1ed6-4fc3-b6fd-b9d49a70cf16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 67.31 16.51)
+		(size 27.94 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2ffaa00f-d926-4f6d-bbac-7dbafb1d3a0f")
+		(property "Sheetname" "PSU"
+			(at 67.31 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PSU.kicad_sch"
+			(at 67.31 29.7946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "~{PWR_LED}{slash}~{PSON}" input
+			(at 95.25 26.67 0)
+			(uuid "0b4d0eab-ec99-4be7-bb01-82e5cba9ed27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SLS_S3" input
+			(at 95.25 24.13 0)
+			(uuid "db94111d-b909-4736-935d-7a7edd79cc69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{PWR_SW}" output
+			(at 95.25 21.59 0)
+			(uuid "2b4b63bc-753c-4fd3-b63d-ebd77c59a1af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{RST_SW}" output
+			(at 95.25 19.05 0)
+			(uuid "3e8b5461-92e3-40e1-83c7-6bd2be9ea87b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 247.65 10.16)
+		(size 27.94 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e0def00-e16d-4a7c-9ecf-7121b021241c")
+		(property "Sheetname" "Gigabit Ethernet"
+			(at 247.65 9.4484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Gigabit Ethernet.kicad_sch"
+			(at 247.65 41.2246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "GbE_PCIe_CLK-" input
+			(at 247.65 31.75 180)
+			(uuid "b335a36f-dd63-4af8-8cf2-3f89eb1ec279")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GbE_PCIe_RX+" output
+			(at 247.65 24.13 180)
+			(uuid "ae4db20b-0be7-41c2-b67e-85faf01a91b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GbE_PCIe_RX-" output
+			(at 247.65 26.67 180)
+			(uuid "7f7a138a-713f-46ba-a959-475348d239c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GbE_PCIe_TX-" input
+			(at 247.65 21.59 180)
+			(uuid "d44a70d6-70d2-469b-91d6-88beedcdfdf0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GbE_PCIe_TX+" input
+			(at 247.65 19.05 180)
+			(uuid "c4639818-eb8f-4be2-8125-d417911533f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GbE_PCIe_CLK+" input
+			(at 247.65 29.21 180)
+			(uuid "6b3f885b-c9a5-458a-9b93-509cff9c107e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{PLT_RST}" input
+			(at 247.65 13.97 180)
+			(uuid "87d99dfc-371c-4a3a-bccc-ec82fce7e8ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 249.9069 88.5825)
+		(size 27.94 39.37)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "70b8c35d-5894-4601-a3d7-95833f63bad9")
+		(property "Sheetname" "GPIO"
+			(at 249.9069 87.8709 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GPIO.kicad_sch"
+			(at 249.9069 128.5371 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "I2C2_SCL" output
+			(at 249.9069 93.6625 180)
+			(uuid "0ae029a7-465c-49d7-a930-9e6d9baf8af9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C4_SCL" output
+			(at 249.9069 103.8225 180)
+			(uuid "296697dc-d706-432c-87d4-fdb6e8afed4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C5_SCL" output
+			(at 249.9069 108.9025 180)
+			(uuid "a0af5ba8-bef4-40bb-97c4-adaf05a32c5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C3_SCL" output
+			(at 249.9069 98.7425 180)
+			(uuid "7a211e96-db9c-495b-9e49-8fca3abcfc13")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SOC_UART0_TX" output
+			(at 249.9069 112.7125 180)
+			(uuid "47840df0-3214-4c77-b4dc-2ad6a1cf5398")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SOC_UART1_TX" output
+			(at 249.9069 117.7925 180)
+			(uuid "84008068-d726-4df5-9f7d-72ebc076c4bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SOC_UART2_TX" output
+			(at 249.9069 122.8725 180)
+			(uuid "0546e9d9-bded-4c9e-bf47-a4df497123ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C3_SDA" bidirectional
+			(at 249.9069 96.2025 180)
+			(uuid "740651b4-7987-4ee2-81aa-f7fcb5246172")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C4_SDA" bidirectional
+			(at 249.9069 101.2825 180)
+			(uuid "47a24ddc-5195-4d93-9aff-17eaeb895790")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C5_SDA" bidirectional
+			(at 249.9069 106.3625 180)
+			(uuid "206d9b3e-df26-40d6-ad83-35cb25aa2519")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "I2C2_SDA" bidirectional
+			(at 249.9069 91.1225 180)
+			(uuid "930da52d-508b-4db6-bc8f-c2dfc2825d8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SOC_UART0_RX" output
+			(at 249.9069 115.2525 180)
+			(uuid "19a52121-9bc1-46b2-88aa-df8f78293744")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SOC_UART2_RX" output
+			(at 249.9069 125.4125 180)
+			(uuid "f02942d0-042d-478c-bc9d-eca538b7226b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SOC_UART1_RX" output
+			(at 249.9069 120.3325 180)
+			(uuid "aaf48967-8dbb-430b-9540-ea9159790252")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 248.92 44.45)
+		(size 27.94 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b508e3f4-d207-4200-a720-8ec857a1be70")
+		(property "Sheetname" "HDMI"
+			(at 248.92 43.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "HDMI.kicad_sch"
+			(at 248.92 80.5946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DDI_B_DDC_SCL" output
+			(at 248.92 53.34 180)
+			(uuid "d60b0f4f-5b32-45c0-aaf4-0b2c564c6836")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_DDC_SDA" bidirectional
+			(at 248.92 55.88 180)
+			(uuid "af4654aa-371b-4f8c-99a9-bd09893241bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX2+" input
+			(at 248.92 64.77 180)
+			(uuid "ad55f9cc-e4c0-4633-9f7c-fd82d9490250")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX2-" input
+			(at 248.92 67.31 180)
+			(uuid "85cb6940-006b-4ec4-b543-3086ca716fc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX1+" input
+			(at 248.92 69.85 180)
+			(uuid "e9ca44a5-ca2c-4359-bdb4-8897c0bb9f9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX1-" input
+			(at 248.92 72.39 180)
+			(uuid "196045bb-412b-4dc5-8533-23641139094f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX0-" input
+			(at 248.92 77.47 180)
+			(uuid "956d1fe2-1b5a-479f-94c6-aedf7bbf4259")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX3+" input
+			(at 248.92 59.69 180)
+			(uuid "8c64f8ff-b090-4981-a12e-8ab82afd13e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX3-" input
+			(at 248.92 62.23 180)
+			(uuid "548d8164-b4af-49cf-b29f-f1c57dd332ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_TX0+" input
+			(at 248.92 74.93 180)
+			(uuid "91fdab70-915c-4f21-8e1e-19c9baf71ef8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DDI_B_HPD" input
+			(at 248.92 49.53 180)
+			(uuid "087d2913-297c-4cea-a1b5-d498a8e6b8f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{PWR_LED}{slash}~{PSON}" input
+			(at 248.92 46.99 180)
+			(uuid "b70a6a6f-bf34-4dba-9ae7-d61754bf31bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Laptop"
+				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
