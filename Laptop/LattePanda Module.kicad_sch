@@ -7420,6 +7420,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Copy twice for hdmi support/leave blank for putting onto a bigger screen as an optional thing\n"
+		(exclude_from_sim no)
+		(at -6.858 155.194 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5dd0f669-6577-4529-b223-7fc5b0f01ee8")
+	)
 	(junction
 		(at 97.79 -101.6)
 		(diameter 0)
@@ -7728,6 +7738,26 @@
 		(at 125.73 19.05)
 		(uuid "fd388ba2-85f6-4778-b04a-8e48f3a355ba")
 	)
+	(polyline
+		(pts
+			(xy 0 162.56) (xy 38.1 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01f39bc1-00e2-416b-9862-e991abcb5e97")
+	)
+	(wire
+		(pts
+			(xy 35.56 138.43) (xy 44.45 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02d87abb-14c5-4c02-b72f-e080b725ace7")
+	)
 	(wire
 		(pts
 			(xy 87.63 -101.6) (xy 87.63 -90.17)
@@ -7777,6 +7807,36 @@
 			(type default)
 		)
 		(uuid "13f05d50-7ddc-4be0-9f02-3d1dffe5dbe6")
+	)
+	(polyline
+		(pts
+			(xy 36.83 162.56) (xy 36.83 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20e0b0a5-26a7-4d05-91a3-46fed72a0999")
+	)
+	(polyline
+		(pts
+			(xy 36.83 163.83) (xy 35.56 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21346309-7044-4f70-9115-f64c94c38c5d")
+	)
+	(polyline
+		(pts
+			(xy 36.83 162.56) (xy 38.1 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2216dacb-50c1-403e-b513-dbb1083e10ed")
 	)
 	(wire
 		(pts
@@ -7828,6 +7888,16 @@
 		)
 		(uuid "449352f4-d4c4-4335-a419-40b25075ad9c")
 	)
+	(polyline
+		(pts
+			(xy 35.56 161.29) (xy 35.56 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53a424d4-337f-4a54-8265-875af682e300")
+	)
 	(wire
 		(pts
 			(xy 82.55 189.23) (xy 85.09 189.23)
@@ -7868,6 +7938,16 @@
 		)
 		(uuid "73fa3a73-0179-495a-8420-4d831a1eac9c")
 	)
+	(polyline
+		(pts
+			(xy 36.83 161.29) (xy 35.56 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b2b2356-d05b-4d62-bb83-7a243141f69c")
+	)
 	(wire
 		(pts
 			(xy 78.74 -101.6) (xy 83.82 -101.6)
@@ -7877,6 +7957,16 @@
 			(type default)
 		)
 		(uuid "8c51bdcb-8a0a-4d41-8151-8ddd1ae95208")
+	)
+	(polyline
+		(pts
+			(xy 35.56 165.1) (xy 34.29 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "994d9481-160a-4131-87b0-ad8ca05dd07c")
 	)
 	(wire
 		(pts
@@ -7888,6 +7978,16 @@
 		)
 		(uuid "9a6326d9-d164-4a8f-9813-e38c3085f7ce")
 	)
+	(polyline
+		(pts
+			(xy 34.29 158.75) (xy 34.29 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a904c6c-c3cd-4f0f-992a-46fe42c28267")
+	)
 	(wire
 		(pts
 			(xy 78.74 -107.95) (xy 78.74 -101.6)
@@ -7897,6 +7997,26 @@
 			(type default)
 		)
 		(uuid "a4a5fd81-03ba-48c0-8459-177f38c04db1")
+	)
+	(polyline
+		(pts
+			(xy 36.83 162.56) (xy 36.83 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b06bd8ed-2f40-4cf5-9993-bcb834285def")
+	)
+	(polyline
+		(pts
+			(xy 35.56 163.83) (xy 35.56 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7a72099-e5dc-4bf0-b17e-5af4f8a104dc")
 	)
 	(wire
 		(pts
@@ -7947,6 +8067,36 @@
 			(type default)
 		)
 		(uuid "d5fe460d-5e02-47da-bf60-7360645c918a")
+	)
+	(polyline
+		(pts
+			(xy 38.1 162.56) (xy 36.83 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db3aa512-3dd0-4946-9a3f-6665cd93cc07")
+	)
+	(polyline
+		(pts
+			(xy 35.56 160.02) (xy 34.29 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc839686-c089-4c4a-925e-5bd39a529f2e")
+	)
+	(polyline
+		(pts
+			(xy 34.29 165.1) (xy 34.29 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dffc88f5-8b60-46d8-b9a8-869b3840817e")
 	)
 	(wire
 		(pts
@@ -8150,7 +8300,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 30.7844 139.1925 270)
+		(at 31.75 138.43 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8160,7 +8310,7 @@
 		(dnp no)
 		(uuid "0fc10a01-f04a-45bb-8e08-f43081ec344f")
 		(property "Reference" "R82"
-			(at 30.0224 143.7645 90)
+			(at 30.988 143.002 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8170,7 +8320,7 @@
 			)
 		)
 		(property "Value" "100K/1%"
-			(at 31.2924 141.7325 90)
+			(at 32.258 140.97 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8180,7 +8330,7 @@
 			)
 		)
 		(property "Footprint" "A_HDJ_Library:R_0402_1005Metric"
-			(at 30.7844 137.4145 90)
+			(at 31.75 136.652 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8191,7 +8341,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.7844 139.1925 0)
+			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8202,7 +8352,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 30.7844 139.1925 0)
+			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8213,7 +8363,7 @@
 			)
 		)
 		(property "SCH_Show_Footprint" ""
-			(at 30.7844 139.1925 0)
+			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8224,7 +8374,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 30.7844 139.1925 0)
+			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8235,7 +8385,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 30.7844 139.1925 0)
+			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8246,7 +8396,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 30.7844 139.1925 0)
+			(at 31.75 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8257,7 +8407,7 @@
 			)
 		)
 		(property "Buy_Link" ""
-			(at -253.6956 -118.6175 0)
+			(at -252.73 -119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8268,7 +8418,7 @@
 			)
 		)
 		(property "DF_Comment" ""
-			(at -253.6956 -118.6175 0)
+			(at -252.73 -119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8279,7 +8429,7 @@
 			)
 		)
 		(property "Field-1" ""
-			(at -253.6956 -118.6175 0)
+			(at -252.73 -119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8296,6 +8446,12 @@
 			(uuid "02af0676-1339-4c02-a9f4-ba732ccbd034")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "R82")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "R82")
@@ -8374,6 +8530,12 @@
 			(uuid "605b7888-4b99-488f-bd07-deebe3231185")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#PWR09")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#PWR09")
@@ -8453,6 +8615,12 @@
 			(uuid "68e1ab88-0d9d-4c13-b3ba-f62216c3758e")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "R85")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "R85")
@@ -8531,6 +8699,12 @@
 			(uuid "bd7c1ed3-afa2-4f50-825f-50bd2418fde1")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#FLG0201")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#FLG0201")
@@ -8609,6 +8783,12 @@
 			(uuid "dfa3b924-0892-4043-a669-55db83687db3")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#PWR010")
@@ -8689,6 +8869,12 @@
 			(uuid "c398a3f1-7252-4ba6-9d47-ae949ab6051d")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#PWR011")
@@ -8767,6 +8953,12 @@
 			(uuid "36b6d8d6-2a96-429b-9323-bf4e25102ba7")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#PWR08")
@@ -8882,6 +9074,12 @@
 			(uuid "b399bbcf-2924-4b55-a184-c76577746a3f")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "R84")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "R84")
@@ -9020,6 +9218,12 @@
 			(uuid "059ef6b2-9e69-404b-aca8-7adada1b5987")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "U80")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "U80")
@@ -9143,6 +9347,12 @@
 			(uuid "d710d443-b67f-416a-bfa4-5d81d46fd6be")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "H8")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "H8")
@@ -10046,6 +10256,12 @@
 			(uuid "49587669-d304-4f7e-8857-531a29101ca4")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "A2")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "A2")
@@ -10128,6 +10344,12 @@
 			(uuid "16c80021-1eae-4141-b8ca-8c6148ac8209")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "C89")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "C89")
@@ -10243,6 +10465,12 @@
 			(uuid "8c80974b-13af-45d1-af6d-aa1353a50c47")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "R83")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "R83")
@@ -10336,6 +10564,12 @@
 			(uuid "72b99c25-06b6-4006-949f-a17d3c03a893")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "LS79")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "LS79")
@@ -10448,6 +10682,12 @@
 			(uuid "69b5db0d-7f23-45e4-876c-90d9c6deeab7")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "TP8")
@@ -10530,6 +10770,12 @@
 			(uuid "01dff0a7-8631-4536-9f1f-5f3a031fdfb3")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "C90")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "C90")
@@ -10608,6 +10854,12 @@
 			(uuid "e9d74787-352b-427b-be86-ea7df0f06a82")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#PWR012")
@@ -10687,6 +10939,12 @@
 			(uuid "9af2e172-ea16-4352-927d-bcabdc74c6e3")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "JP79")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "JP79")
@@ -10765,6 +11023,12 @@
 			(uuid "39f7d638-f296-4b96-8b77-8461b86259c8")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#PWR013")
@@ -10923,6 +11187,12 @@
 			(uuid "b569f73e-b052-43e8-9923-01cabafac292")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "R4")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "R4")
@@ -11081,6 +11351,12 @@
 			(uuid "6f6188b2-4a2f-4761-a9c0-20bdd6e0b68a")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "BT3")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "BT3")
@@ -11237,6 +11513,12 @@
 			(uuid "cbf2eadd-0fe1-4641-83a8-965a85d3ea00")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "R21")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "R21")
@@ -11315,6 +11597,12 @@
 			(uuid "3dd98e72-d4ca-4a50-9ea1-85a9f8a04ea4")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "#PWR014")
@@ -11471,6 +11759,12 @@
 			(uuid "6fdf4ac6-5f70-43d2-8a42-f6a2a7f243ac")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "R79")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "R79")
@@ -11594,6 +11888,12 @@
 			(uuid "585dbbe7-f7b2-440b-ae4b-547be3b3d20f")
 		)
 		(instances
+			(project "LattePanda Module"
+				(path "/156b2653-97e9-4895-99d4-c2e9aa3da6e2"
+					(reference "H7")
+					(unit 1)
+				)
+			)
 			(project "Laptop"
 				(path "/7ffaaef5-e858-447d-8cbe-7e96c7b2f980/13c54872-ea97-42cb-a35e-6788144669b6"
 					(reference "H7")
@@ -11602,4 +11902,10 @@
 			)
 		)
 	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )
